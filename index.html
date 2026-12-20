@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rockfort's Catering Service &amp; Event Management | Trichy</title>
+<meta name="description" content="Wedding decoration, catering and event management in Mannachanallur, Trichy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Mukta:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav" id="top">
+  <a class="brand" href="#home" aria-label="Rockfort's home">
+    <span class="logo">R</span>
+    <span class="brand-text"><strong>Rockfort's</strong><small>Catering &amp; Event Management</small></span>
+  </a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+  <nav id="navLinks" aria-label="Main">
+    <a href="#home">Home</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#services">Services</a>
+    <a href="#booking">Booking</a>
+    <a href="#help">Help</a>
+  </nav>
+</header>
+
+<main>
+<!-- HOME -->
+<section id="home" class="hero" aria-label="Welcome">
+  <div class="slides" id="slides">
+    <div class="slide active imgbox"><img src="https://i.pinimg.com/736x/42/0f/90/420f907f1cd3cc4d55a6d5cb980d5e54.jpg" onerror="this.remove()"></div>
+    <div class="slide imgbox"><img src="https://i.pinimg.com/1200x/b0/05/3b/b0053bca0ecef533594434e6e165adbc.jpg" alt="Luxury catering arrangement" onerror="this.remove()"></div>
+    <div class="slide imgbox"><img src="https://i.pinimg.com/736x/2b/dd/3b/2bdd3bac54f34cdb845ff6852d3434d3.jpg" alt="Traditional event stage decoration" onerror="this.remove()"></div>
+  </div>
+  <div class="hero-shade"></div>
+  <div class="hero-copy">
+    <h1>Making Your Special Moments Unforgettable</h1>
+    <p>From temple-style pandhals to a full banana-leaf feast, we plan, decorate and serve every function with traditional warmth and polished detail.</p>
+  </div>
+  <a class="btn btn-gold hero-book" href="#booking">Book Now</a>
+  <button class="arrow prev" id="prev" aria-label="Previous slide">&#10094;</button>
+  <button class="arrow next" id="next" aria-label="Next slide">&#10095;</button>
+  <div class="dots" id="dots" role="tablist" aria-label="Slide indicators"></div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio" class="section">
+  <div class="head"><h2>Our Portfolio</h2><p>A look at functions we have decorated, catered and managed.</p></div>
+  <div class="grid" id="portfolioGrid"></div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section alt">
+  <div class="head"><h2>Our Services</h2><p>Choose one service or combine several for your function.</p></div>
+  <div class="filter">
+    <label for="serviceFilter">Show service</label>
+    <select id="serviceFilter"></select>
+  </div>
+  <div class="grid" id="serviceGrid"></div>
+</section>
+
+<!-- BOOKING -->
+<section id="booking" class="section">
+  <div class="head"><h2>Booking Enquiry</h2><p>Fill in your details. We will open WhatsApp with your enquiry ready to send.</p></div>
+  <form id="bookingForm" class="form" novalidate>
+    <div class="alert" id="formAlert" role="alert" hidden></div>
+    <div class="row">
+      <div class="field"><label for="name">Full name *</label><input id="name" type="text" autocomplete="name" required></div>
+      <div class="field"><label for="mobile">Mobile number *</label><input id="mobile" type="tel" inputmode="numeric" placeholder="10-digit number" autocomplete="tel" required></div>
+    </div>
+    <div class="row">
+      <div class="field"><label for="eventType">Event type *</label>
+        <select id="eventType" required>
+          <option value="">Select event type</option>
+          <option>Wedding</option><option>Reception</option><option>Engagement</option><option>Birthday Function</option>
+          <option>Housewarming</option><option>Puberty / Ear-piercing Function</option><option>Corporate Event</option><option>Other</option>
+        </select></div>
+      <div class="field"><label for="eventDate">Event date *</label><input id="eventDate" type="date" required></div>
+    </div>
+    <div class="row">
+      <div class="field"><label for="location">Event location *</label><input id="location" type="text" required></div>
+      <div class="field"><label for="guests">Expected guests *</label><input id="guests" type="number" min="1" required></div>
+    </div>
+    <fieldset class="field">
+      <legend>Required services * <small>(choose one or more)</small></legend>
+      <div class="checks" id="serviceChecks"></div>
+    </fieldset>
+    <div class="field"><label for="notes">Additional requirements</label><textarea id="notes" rows="4" placeholder="Menu preferences, theme, timings..."></textarea></div>
+    <button class="btn btn-gold" type="submit">Submit Booking</button>
+    <p class="note">Submitting opens WhatsApp with your message. Your enquiry is sent only after you press Send there, and we confirm the booking with you by phone.</p>
+  </form>
+</section>
+
+<!-- HELP -->
+<section id="help" class="section alt">
+  <div class="head"><h2>Help &amp; Contact</h2><p>Questions about dates, menus or pricing? Call or message us. We are happy to help.</p></div>
+  <div class="help-wrap">
+    <div class="card-info">
+      <h3>ROCKFORT'S CATERING SERVICE &amp; EVENT MANAGEMENT</h3>
+      <p class="owner">Proprietor: S. Ramajeyam, B.E.</p>
+      <ul class="phones">
+        <li><a href="tel:+919384787585">93847 87585</a></li>
+        <li><a href="tel:+919688797641">96887 97641</a></li>
+        <li><a href="tel:+916382586193">63825 86193</a></li>
+        <li><a href="tel:+916379039895">63790 39895</a></li>
+      </ul>
+      <address>Poonampalayam, Mannachanallur,<br>Trichy, Tamil Nadu.</address>
+      <div class="actions">
+        <a class="btn btn-gold" href="https://wa.me/919384787585?text=Hello%20Rockfort's%2C%20I%20would%20like%20to%20enquire%20about%20your%20services." target="_blank" rel="noopener">Chat on WhatsApp</a>
+        <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&query=Poonampalayam+Mannachanallur+Trichy+Tamil+Nadu" target="_blank" rel="noopener">Open in Google Maps</a>
+      </div>
+    </div>
+    <div class="map">
+      <iframe title="Map of Poonampalayam, Mannachanallur" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://maps.google.com/maps?q=Poonampalayam%20Mannachanallur%20Trichy&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="foot-grid">
+    <div><h4>Rockfort's</h4><p>Catering Service &amp; Event Management, Trichy.</p></div>
+    <nav aria-label="Footer"><h4>Links</h4>
+      <a href="#home">Home</a><a href="#portfolio">Portfolio</a><a href="#services">Services</a><a href="#booking">Booking</a><a href="#help">Help</a>
+    </nav>
+    <div><h4>Contact</h4>
+      <p><a href="tel:+919384787585">93847 87585</a><br><a href="tel:+919688797641">96887 97641</a></p>
+      <p>Poonampalayam, Mannachanallur, Trichy, Tamil Nadu.</p>
+    </div>
+  </div>
+  <p class="copy">&copy; <span id="year">2026</span> Rockfort's Catering Service &amp; Event Management. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

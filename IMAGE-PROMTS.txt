@@ -1,0 +1,28 @@
+SAVE ALL IMAGES IN THIS "images" FOLDER, WITH EXACTLY THESE FILENAMES (.jpg).
+Hero images: 1920x1080. Cards: 1200x800. Keep the left third of hero images calmer, because the heading sits there.
+Style for every prompt: realistic photograph, warm lighting, plum, soft gold and cream colour tones, no text, no watermark, no faces in close-up.
+
+HERO
+hero-wedding.jpg     South Indian wedding mandap decorated with jasmine and marigold garlands, brass lamps, plum and gold drapes, wide shot
+hero-catering.jpg    luxury catering buffet, brass vessels, banana leaf plates, South Indian dishes, gold chafing dishes, elegant hall
+hero-stage.jpg       traditional South Indian event stage, floral backdrop, gold pillars, silk drapes in plum, kolam in front, warm lights
+
+PORTFOLIO
+portfolio-wedding.jpg      wedding stage decoration with flowers and brass lamps
+portfolio-reception.jpg    reception hall evening, warm fairy lights, stage and round tables
+portfolio-catering.jpg     banana-leaf South Indian meal served in rows at a function
+portfolio-birthday.jpg     birthday party decoration, balloons in plum and gold, cake table
+portfolio-stage.jpg        floral stage with gold drapes and traditional lamps
+portfolio-traditional.jpg  temple-style housewarming function, banana trees at entrance, kolam, brass pots
+
+SERVICES
+service-pandhal.jpg    large decorated wedding pandhal with fabric ceiling and flower arches
+service-catering.jpg   chefs serving South Indian food from large brass vessels
+service-event.jpg      event planner coordinating a decorated wedding hall
+service-icecream.jpg   ice cream counter with colourful scoops and snack trays at a function
+service-grocery.jpg    fresh vegetables and grocery sacks arranged neatly in a market stall
+service-banana.jpg     fresh banana leaves stacked and banana trees tied at a decorated gate
+service-dj.jpg         DJ console with stage lights, and bridal makeup kit with bangles
+
+Until you add photos, each card shows a plum and gold gradient automatically, so the site never looks broken.
+To use a real customer photo, save it with the same filename, or change the filename in script.js (PORTFOLIO and SERVICES lists).
